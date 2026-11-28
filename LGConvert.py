@@ -113,7 +113,7 @@ class LGConvertWindow(QWidget):
         self.init_ui()
 
     def init_ui(self):
-        self.setWindowTitle("LGConvert 4 (Python 3.15.2)")
+        self.setWindowTitle("LGConvert 5.32.11")
         self.resize(680, 520)
         self.setStyleSheet("""
             QWidget { background-color: #050505; color: #00ff66; font-family: 'Consolas', 'Courier New', monospace; }
@@ -128,7 +128,7 @@ class LGConvertWindow(QWidget):
 
         layout = QVBoxLayout()
 
-        title_label = QLabel("=== LGCONVERT 4 - MEDIA DOWNLOADER HUB ===")
+        title_label = QLabel("=== LGCONVERT 5.32.11")
         title_label.setAlignment(Qt.AlignCenter)
         layout.addWidget(title_label)
 
@@ -215,7 +215,7 @@ class LGConvertWindow(QWidget):
     def start_download(self):
         url = self.url_input.text().strip()
         if not url:
-            self.log("[ERROR] Ingresa una URL válida.")
+            self.log("[ERROR] Ingresa una URL válida o prueba con otra.")
             return
 
         save_path = self.path_input.text().strip()
